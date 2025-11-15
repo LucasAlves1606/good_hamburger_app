@@ -1,0 +1,42 @@
+[
+  {
+    "id": "burger",
+    "name": "Burger",
+    "price": 5.00,
+    "category": "sandwich",
+    "type": "sandwich",
+    "imagePath": "assets/images/cheese_burger.jpeg"
+  },
+  {
+    "id": "egg",
+    "name": "Egg",
+    "price": 4.50,
+    "category": "sandwich",
+    "type": "sandwich",
+    "imagePath": "assets/images/cheese_egg.jpg"
+  },
+  {
+    "id": "bacon",
+    "name": "Bacon",
+    "price": 7.00,
+    "category": "sandwich",
+    "type": "sandwich",
+    "imagePath": "assets/images/cheese_bacon.jpg"
+  },
+  {
+    "id": "fries",
+    "name": "Fries",
+    "price": 2.00,
+    "category": "extra",
+    "type": "fries",
+    "imagePath": "assets/images/fries.jpg"
+  },
+  {
+    "id": "soft_drink",
+    "name": "Soft Drink",
+    "price": 2.50,
+    "category": "extra",
+    "type": "soft_drink",
+    "imagePath": "assets/images/soft_drink.jpg"
+  }
+]

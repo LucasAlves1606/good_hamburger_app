@@ -1,0 +1,13 @@
+# Arquivos gerados pelo Flutter
+.dart_tool/
+.idea/
+.vscode/
+build/
+*.iml
+*.metadata
+*.packages
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# Arquivos de IDE
+*.DS_Store

@@ -53,3 +53,54 @@ Utilities:
 device_preview: To test responsiveness across multiple devices.
 
 intl: For formatting dates on the "Submitted Orders" screen.
+
+--How to Run the Project
+Prerequisites
+You must have the Flutter SDK (version 3.19 or higher) installed. 
+
+1.Clone and Install
+Clone the repository:
+
+Bash
+
+git clone [YOUR_REPOSITORY_URL_HERE]
+Navigate into the project directory:
+
+Bash
+
+cd good_hamburger
+Install the dependencies:
+
+Bash
+
+flutter pub get
+
+2.Run the Application
+Connect a device or launch an emulator/simulator.
+
+Run the app:
+
+Bash
+
+flutter run
+The application will launch in debug mode with DevicePreview enabled, allowing you to switch between different device types (iPhone, Pixel, Tablet, etc.) to verify the layout.
+
+--How to Run Tests
+The project includes unit tests for the discount calculation logic (Bonus Requirement). 
+
+To run all unit tests, execute the following command in your terminal:
+
+Bash
+
+flutter test
+The tests are located in test/cart_provider_test.dart.
+
+--Limitations and Assumptions
+
+Data Persistence: As per the guidelines, there is no external database. The cart and order history are stored in memory (using Riverpod) and will be lost if the application is fully closed. 
+
+
+
+Menu Data: The menu is loaded from a local menu.json file, as requested, not from a live API. 
+
+Images: Product images are loaded locally from the assets/images/ folder.
